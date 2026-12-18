@@ -139,7 +139,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
-				PRODUCT_BUNDLE_IDENTIFIER = "local.background-sounds-toggle";
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.sploiselle.background-sounds-toggle";
 				PRODUCT_NAME = "Background Sounds Toggle";
 			};
 			name = Debug;
@@ -154,7 +154,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
-				PRODUCT_BUNDLE_IDENTIFIER = "local.background-sounds-toggle";
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.sploiselle.background-sounds-toggle";
 				PRODUCT_NAME = "Background Sounds Toggle";
 			};
 			name = Release;
